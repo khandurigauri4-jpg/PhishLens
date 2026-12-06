@@ -1,0 +1,28 @@
+
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+!.env.example
+
+# Build files
+*.o
+*.out
+*.exe
+
+# Compiled C/C++ programs
+detection-engine/**/bin/
+detection-engine/**/build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+
+# Editor
+.vscode/

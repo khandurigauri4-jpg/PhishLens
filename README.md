@@ -25,7 +25,7 @@ identify potentially suspicious URLs and fraudulent text messages.
 
 **Detection Engine:** C, C++
 
-**Cloud:** AWS
+**Cloud:** Render, Neon (PostgreSQL)
 
 ## Project Status
 

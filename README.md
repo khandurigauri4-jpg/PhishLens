@@ -29,7 +29,7 @@ identify potentially suspicious URLs and fraudulent text messages.
 
 ## Project Status
 
-Currently under development.
+deployed.
 
 ## Developer
 

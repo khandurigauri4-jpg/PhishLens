@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PhishLens helps you assess suspicious URLs and text messages with clear risk explanations.">
+  <title>PhishLens | Stay Ahead. Stay Protected.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="home">
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="PhishLens home">
+      <span class="brand-mark"><svg viewBox="0 0 40 44" aria-hidden="true"><path d="M20 2 36 9v12c0 10-6.8 17-16 21C10.8 38 4 31 4 21V9L20 2Z" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="m14 21 4 4 9-10" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="20" r="12" fill="none" stroke="currentColor" stroke-opacity=".35"/></svg></span>
+      <span class="brand-name">Phish<span>Lens</span></span>
+      <span class="brand-divider"></span>
+      <span class="brand-tagline">Explainable Digital Threat<br>Detection System</span>
+    </a>
+    <button class="mobile-menu-button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="index.html">Home</a>
+      <a class="nav-link" href="scanner.html">Scan</a>
+      <a class="nav-link" href="dashboard.html">Dashboard</a>
+      <a class="nav-link" href="history.html">History</a>
+      <a class="nav-link" href="reports.html">Reports</a>
+    </nav>
+    <a class="header-action" href="scanner.html"><span class="status-dot"></span> Start scanning <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-icon">⌁</span> URL &amp; MESSAGE THREAT DETECTION</div>
+        <h1>Stay Ahead.<br><span>Stay Protected.</span></h1>
+        <p class="hero-description">PhishLens helps you examine suspicious links and text messages, understand the warning signs, and make safer decisions online.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="scanner.html">Analyse Now <span>→</span></a>
+          <a class="button button-secondary" href="#how-it-works"><span class="play-icon">▶</span> See how it works</a>
+        </div>
+        <div class="hero-proof"><span class="proof-icon">✓</span> Clear explanations. Not just a risk label.</div>
+      </div>
+
+      <div class="hero-visual" aria-label="Illustration of digital threat protection">
+        <div class="orbit orbit-large"></div><div class="orbit orbit-small"></div>
+        <div class="map-dots"></div>
+        <div class="floating-alert alert-left"><span class="alert-symbol">!</span><span><small>URL CHECK</small><strong>Unknown domain</strong></span></div>
+        <div class="floating-alert alert-right"><span class="alert-symbol">!</span><span><small>MESSAGE CHECK</small><strong>Urgent prize claim</strong></span></div>
+        <div class="shield-glow"></div>
+        <div class="hero-shield">
+          <svg viewBox="0 0 190 220" role="img" aria-label="Shield with search icon"><defs><linearGradient id="shieldFill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20d8ff"/><stop offset=".5" stop-color="#1268ff"/><stop offset="1" stop-color="#102e85"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><path d="M95 8 166 38v57c0 53-28 91-71 116C52 186 24 148 24 95V38L95 8Z" fill="url(#shieldFill)" stroke="#57eaff" stroke-width="5" filter="url(#glow)"/><path d="M95 25 150 48v47c0 42-21 72-55 94-34-22-55-52-55-94V48l55-23Z" fill="#071c48" fill-opacity=".45" stroke="#8cf4ff" stroke-opacity=".65" stroke-width="2"/><circle cx="86" cy="91" r="27" fill="none" stroke="#d8fbff" stroke-width="8"/><path d="m106 111 27 28" stroke="#d8fbff" stroke-width="9" stroke-linecap="round"/></svg>
+        </div>
+        <div class="scan-rings"><span></span><span></span><span></span></div>
+        <div class="visual-caption"><span class="pulse-dot"></span> PROTECTION IN PROGRESS</div>
+      </div>
+    </section>
+
+    <section class="scanner-choice section-shell">
+      <a class="scanner-card" href="scanner.html?type=url">
+        <span class="scanner-icon link-icon">↗</span>
+        <span class="scanner-card-copy"><strong>URL Scanner</strong><small>Check website links for phishing, fraud and suspicious patterns.</small></span>
+        <span class="mini-browser"><span></span><span></span><span></span><b>WWW</b><i>↗</i></span>
+        <span class="card-arrow">↗</span>
+      </a>
+      <a class="scanner-card" href="scanner.html?type=message">
+        <span class="scanner-icon message-icon">▤</span>
+        <span class="scanner-card-copy"><strong>Message Scanner</strong><small>Paste suspicious SMS or text messages to examine warning signs.</small></span>
+        <span class="mini-phone"><span></span><span></span><span></span><i>!</i></span>
+        <span class="card-arrow">↗</span>
+      </a>
+    </section>
+
+    <section class="feature-strip section-shell">
+      <div class="feature-mini"><span class="feature-mini-icon">♢</span><strong>Risk Score (0–100)</strong><small>Understand the threat level</small></div>
+      <div class="feature-mini"><span class="feature-mini-icon">⌘</span><strong>Explainable Results</strong><small>Know why it's suspicious</small></div>
+      <div class="feature-mini"><span class="feature-mini-icon">▤</span><strong>Scan History</strong><small>Review saved scan results</small></div>
+      <div class="feature-mini"><span class="feature-mini-icon">▥</span><strong>Threat Analytics</strong><small>Explore your scan trends</small></div>
+      <div class="feature-mini"><span class="feature-mini-icon">⇩</span><strong>Download Report</strong><small>Keep a copy of your result</small></div>
+    </section>
+
+    <section class="content-section section-shell" id="how-it-works">
+      <div class="section-heading"><div><div class="eyebrow">SIMPLE. CLEAR. USEFUL.</div><h2>How PhishLens works</h2></div><p>Get an understandable assessment in three simple steps.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-icon">⌁</div><h3>Submit content</h3><p>Paste a website URL or a suspicious text message into the relevant scanner.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-icon">⌕</div><h3>Examine patterns</h3><p>PhishLens checks for suspicious indicators and calculates a risk score.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-icon">✓</div><h3>Understand the result</h3><p>Review the detected patterns, save your scan and download its report.</p></article>
+      </div>
+    </section>
+
+    <section class="bottom-cta section-shell">
+      <div><div class="eyebrow">A MORE INFORMED CLICK</div><h2>Pause. Check. Then proceed.</h2><p>Make suspicious digital content easier to understand.</p></div>
+      <a class="button button-primary" href="scanner.html">Open PhishLens <span>→</span></a>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html">◈ Phish<span>Lens</span></a><span>Explainable Digital Threat Detection System</span><span>© <span data-year></span> PhishLens</span></footer>
+  <div class="toast-region" aria-live="polite"></div>
+</body>
+</html>

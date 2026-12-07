@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scan Reports | PhishLens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><script src="js/main.js" defer></script><script src="js/reports.js" defer></script>
+</head>
+<body data-page="reports">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 40 44"><path d="M20 2 36 9v12c0 10-6.8 17-16 21C10.8 38 4 31 4 21V9L20 2Z" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="m14 21 4 4 9-10" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg></span><span class="brand-name">Phish<span>Lens</span></span><span class="brand-divider"></span><span class="brand-tagline">Explainable Digital Threat<br>Detection System</span></a>
+    <button class="mobile-menu-button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="scanner.html">Scan</a><a class="nav-link" href="dashboard.html">Dashboard</a><a class="nav-link" href="history.html">History</a><a class="nav-link active" href="reports.html">Reports</a></nav>
+    <a class="header-action" href="scanner.html"><span class="status-dot"></span> New scan <span>↗</span></a>
+  </header>
+  <main class="page-shell">
+    <div class="page-heading"><div><div class="eyebrow">YOUR SCAN DOCUMENTS</div><h1>Downloadable <span>reports</span></h1><p>Choose a previous scan to view or download its detailed report.</p></div><a class="button button-primary" href="history.html">View history <span>→</span></a></div>
+    <section class="report-layout">
+      <div class="panel report-list-panel"><div class="panel-title-row"><div><h3>Available scan reports</h3><p>Reports are generated from saved scan results.</p></div><span class="small-icon">⇩</span></div><div id="reportList" class="report-list"><div class="empty-state"><span>▤</span><h3>No reports yet</h3><p>Complete a URL or message scan to create your first report.</p><a class="button button-primary" href="scanner.html">Start scanning</a></div></div></div>
+      <aside class="panel report-info-panel"><div class="report-art">▤<span>PDF</span></div><h3>What's in a report?</h3><ul class="check-list"><li><span>✓</span> Submitted content and scan type</li><li><span>✓</span> Risk score and risk level</li><li><span>✓</span> Detected patterns and explanations</li><li><span>✓</span> Suggested safety action</li><li><span>✓</span> Scan date and time</li></ul><p class="report-info-note">Use the download option to save a standalone HTML report. You can also print it or choose “Save as PDF” in your browser's print dialog.</p></aside>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html">◈ Phish<span>Lens</span></a><span>Explainable Digital Threat Detection System</span><span>© <span data-year></span> PhishLens</span></footer>
+  <div class="toast-region" aria-live="polite"></div>
+</body>
+</html>

@@ -101,7 +101,7 @@ document.addEventListener("DOMContentLoaded", function () {
     try {
       const scan = await PhishLens.requestScan(currentType, content);
       latestScan = scan;
-      PhishLens.saveScan(scan);
+      window.dispatchEvent(new Event("phishlens:history-updated"));
       showResult(scan);
       resultSection.classList.remove("hidden");
       resultSection.scrollIntoView({ behavior: "smooth", block: "start" });

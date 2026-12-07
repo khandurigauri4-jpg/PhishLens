@@ -1,6 +1,6 @@
 /* Shared PhishLens helpers and API connection. */
 (function () {
-  const API_BASE = "http://localhost:5001/api";
+  const API_BASE = "/api";
 
   function escapeHTML(value) {
     return String(value ?? "").replace(/[&<>"']/g, function (character) {
